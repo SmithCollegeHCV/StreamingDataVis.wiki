@@ -7,7 +7,7 @@ Goals for the week:
 
 5/30/ 17
 What I did:
--13% done with Lynda d3 tutorial 
--Made visualization comparing impact hours and people for each program but want to come up with a better way to represent it, and find out percentage increase
+- 13% done with Lynda d3 tutorial 
+- Made visualization comparing impact hours and people for each program but want to come up with a better way to represent it, and find out percentage increase
 
 
