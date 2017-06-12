@@ -39,11 +39,11 @@ What I did:
 
 6/12/2017 
 Goals for week: 
-Finish D3 Tutorial 
-figure out how to make an interactive visual 
-Talk to Jordan about how to find numbers/ data for the type of information that Zaza wants using the spreadsheet that was given (need to figure out how to make calculations based on names (count "new names" etc.) 
-Learn more about streaming data viz project 
-Work on mental health interface 
+-Finish D3 Tutorial 
+-figure out how to make an interactive visual 
+-Talk to Jordan about how to find numbers/ data for the type of information that Zaza wants using the spreadsheet -that was given (need to figure out how to make calculations based on names (count "new names" etc.) 
+-Learn more about streaming data viz project 
+-Work on mental health interface 
 
 
 
