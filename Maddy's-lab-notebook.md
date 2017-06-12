@@ -14,6 +14,8 @@ What I did:
 What I did:
 - Figured out how to make custom calculations on Tableau
 - Made 3 new visualizations 
+
+
 - Realized that the data has been updated, ran into Tableau problems trying to update it, ended up making a new tableau 
 - Finished recreating one of the original 3
 
@@ -28,6 +30,21 @@ What I did:
 - Entered data on substance disorders on dsm-5 symptoms spreadsheet 
 - d3 course 20% completed 
 - made a bar chart and circle chart using d3
+
+6/2- 12/17
+What I did:
+- Visuals for Design thinking finished 
+- met with Zaza and talked about bar charts being boring, she thinks a d3 visualization would be cool 
+- want to create a d3 model that shows where individual people are moving from 1 year to another 
+
+6/12/2017 
+Goals for week: 
+Finish D3 Tutorial 
+figure out how to make an interactive visual 
+Talk to Jordan about how to find numbers/ data for the type of information that Zaza wants using the spreadsheet that was given (need to figure out how to make calculations based on names (count "new names" etc.) 
+Learn more about streaming data viz project 
+Work on mental health interface 
+
 
 
 
