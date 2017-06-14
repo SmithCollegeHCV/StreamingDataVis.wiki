@@ -45,6 +45,16 @@ Goals for week:
 - Learn more about streaming data viz project 
 - Work on mental health interface 
 
+6/13/2017
+What I did:
+- 35% finished with d3 tutorial 
+
+6/14/17
+What I did
+- 41% finished with d3 tutorial 
+- made an area chart and axis, learned about different types of curves
+- learned some java script 
+
 
 
 
