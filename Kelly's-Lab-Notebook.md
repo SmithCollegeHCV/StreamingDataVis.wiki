@@ -1,3 +1,10 @@
+# Goals for the Week of 6/19
+- Choose sub-project
+
+## Mon 6/19
+### End
+- Team meeting
+
 # Goals for the Week of 5/30
 - Try out Microsoft Power BI
 - Figure out what specific things we need to do...like coordinated views?
