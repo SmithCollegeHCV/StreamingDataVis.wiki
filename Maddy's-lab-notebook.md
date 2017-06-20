@@ -55,6 +55,9 @@ What I did
 - made an area chart and axis, learned about different types of curves
 - learned some java script 
 
-
+6/20/17
+-Done with d3 tutorial on Lynda 
+-playing around with making my own d3 stuff
+- posted to design thinking blog the tableau visuals that I've done so far 
 
 
