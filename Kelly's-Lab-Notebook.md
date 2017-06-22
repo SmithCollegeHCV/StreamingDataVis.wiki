@@ -5,6 +5,13 @@
 ### Goal
 - Figure out languages/frameworks to use?
 
+### End
+- On Thursday morning I thought our VA system would be to animate the vehicles on the given map of Lekagul Roadways, kind of like Noda’s animated flight map. So I did research based on that assumption (see VAST Challenge 2017 Research Google Doc)
+- Looked into how to interpolate between 2 pts, how to use transitions to smooth between 2 states, PubNub
+- Found lots of examples
+- Attempted to run Noda's flight map code on my own computer but I think I'm missing some file still because it doesn't quite work
+- At the end of the day I realized we might not be able to figure out exactly which route the vehicles were taking based on the provided data, as there are multiple ways to get to many of the checkpoints.
+
 ## Wed 6/21
 ### End
 - Team meeting about 2 tracks
