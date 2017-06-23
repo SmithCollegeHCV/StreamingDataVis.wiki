@@ -1,6 +1,13 @@
 # Goals for the Week of 6/19
 - Choose sub-project
 
+## Fri 6/23
+### End
+- Researched different options for streaming data visualizations. Need to discuss with rest of team on Monday
+- Researched time based visualizations
+- Made circle travel around Lekagul map based on given points
+- Read through pg 13 of VA survey paper
+
 ## Thu 6/22
 ### Goal
 - Figure out languages/frameworks to use?
