@@ -3,7 +3,7 @@
 - Talk with teammates about visualization design
 
 ### End
-- 
+- Talked a bit about project in weekly meeting
 
 # Goals for the Week of 6/19
 - Choose sub-project
