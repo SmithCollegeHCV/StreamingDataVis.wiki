@@ -15,6 +15,14 @@ What I did:
 - Figured out how to make custom calculations on Tableau
 - Made 3 new visualizations 
 
+6/26/17
+What I did:
+-Learning force in d3 
+
+Goals for the week:
+- make a d3 visualization for design thinking with fake data
+- start exploring vast challenge 
+
 
 - Realized that the data has been updated, ran into Tableau problems trying to update it, ended up making a new tableau 
 - Finished recreating one of the original 3
