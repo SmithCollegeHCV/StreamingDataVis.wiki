@@ -1,3 +1,10 @@
+## Mon 6/26
+### Goal
+- Talk with teammates about visualization design
+
+### End
+- 
+
 # Goals for the Week of 6/19
 - Choose sub-project
 
