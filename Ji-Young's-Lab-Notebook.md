@@ -1,6 +1,9 @@
 ## 06/27
-- [ ] Use Tableau to analyze updated data 
-
+- [x] Use Tableau to analyze updated data that contain `timeStayed`. 
+I made a visualization that showed the average time stayed per day of the week. Again, it seemed obvious that the average time stayed was the longest on Friday. I also tried average time stayed for each type of car. It showed that car type 1 and car type 2 had the longest and car type 4, 5, and 6 had the shortest length of time stayed. 
 
 ## 06/26
-The data contained information about cars entering and exiting the park from May 2015 to May 2016. I added three new columns to the dataset using R. `date` represents date acquired from the `timestamp` that has both the date and time. `dayOfWeek` represents which day of the week that date was so that we can see whether people were more concentrated on specific days of the week. `num.of.people.entered` represents the number of people that entered the entrance gate per day. This was done after grouping by IDs and date, so that we do not count more than one ID on the same day. 
+- [x] Create a column for date in the right format for conversion (`date`)
+- [x] Create a column that shows which day of the week the date is (`day.of.week`) 
+- [x] Create a column that shows the number of people that entered the park, using the first appearance of the ID per day (`num.of.people.entered`)
+I tried some visualizations using Tableau with the new columns, but they seemed to be obvious in that more people enter from Friday to the weekend.  
