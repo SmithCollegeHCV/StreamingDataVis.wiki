@@ -1,3 +1,7 @@
+## 06/27/2017
+* calculate the time that each id has stayed in the park.
+* calculate the time difference between every two data entry (if they have same id), so we can figure out what is the average speed/time distribution between each two adjacent sensors. 
+
 ## 06/26/2017
 After reading the data and its description provided for the vast challenge, I noticed that the current data is definitely not enough for us to discover any pattern. 
 Kelly suggested us to create animation of cars moving around on the map. Animation is a great idea, but we decided to search for certain patterns without animation first. 
