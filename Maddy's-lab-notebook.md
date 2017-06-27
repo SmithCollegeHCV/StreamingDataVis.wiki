@@ -69,3 +69,7 @@ What I did
 - posted to design thinking blog the tableau visuals that I've done so far 
 
 
+6/27/ 17
+- Started playing with maps on d3
+- made additional calculations on gate sensor data 
+- made tableau visualizations of times and car ids 
