@@ -73,3 +73,6 @@ What I did
 - Started playing with maps on d3
 - made additional calculations on gate sensor data 
 - made tableau visualizations of times and car ids 
+
+6/28/17
+- made a python code that reads csv file of sensor data and produces another csv file with averages/ useful info 
