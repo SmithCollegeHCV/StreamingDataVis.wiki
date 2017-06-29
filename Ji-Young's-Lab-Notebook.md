@@ -1,12 +1,3 @@
-## 06/28
-- [x] Calculate the average arrival_intake, average intake_checkout, and average total times, having the people who came the same amount of time before or after the opening time as one group. (`avg.arrival_intake`, `avg.intake_checkout`, `avg.total.time`)
-
-We decided to have four different time ranges. 
-1. People who came more than an hour before the opening time
-2. People who came before the opening time by less than or equal to an hour
-3. People who came after the opening time by less than or equal to an hour
-4. People who came more than an hour after the opening time
-
 ## 06/27
 - [x] Use Tableau to analyze updated data that contain `timeStayed`.
  
