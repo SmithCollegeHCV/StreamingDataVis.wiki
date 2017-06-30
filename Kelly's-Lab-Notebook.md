@@ -1,3 +1,7 @@
+## Fri 6/30
+### End
+- Committed prototype map animation files to master branch
+
 ## Mon 6/26
 ### Goal
 - Talk with teammates about visualization design
