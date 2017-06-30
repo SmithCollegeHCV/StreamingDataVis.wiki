@@ -1,3 +1,7 @@
+## 06/30
+- [x] Write code to compute each of the color pixels in the image and move it to CSV file (`MapGUIST.java`), using the files from 212
+- [x] Use R to categorize each of the pixels to background, road, or gate names
+
 ## 06/27
 - [x] Use Tableau to analyze updated data that contain `timeStayed`.
  
