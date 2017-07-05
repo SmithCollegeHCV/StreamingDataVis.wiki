@@ -1,3 +1,7 @@
+## 07/05
+- [x] Discussed as a group about what kind of animation or visualization we would want using the car data
+- [x] Made a decision to use a directed graph
+
 ## 06/30
 - [x] Write code to compute each of the color pixels in the image and move it to CSV file (`MapGUIST.java`), using the files from 212
 - [x] Use R to categorize each of the pixels to background, road, or gate names
