@@ -75,4 +75,7 @@ What I did
 - made tableau visualizations of times and car ids 
 
 6/28/17
-- made a python code that reads csv file of sensor data and produces another csv file with averages/ useful info 
+- made a python code that reads csv file of sensor data and produces another csv file with averages/ useful info
+
+7/10/17
+-made Python script w/ Ji Young to find unique routes and produce a parallel list of the car IDs that took that route 
