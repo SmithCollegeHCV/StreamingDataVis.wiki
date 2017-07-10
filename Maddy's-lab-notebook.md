@@ -79,3 +79,5 @@ What I did
 
 7/10/17
 -made Python script w/ Ji Young to find unique routes and produce a parallel list of the car IDs that took that route 
+-made Python script for Evan's d3 map that re-organzied the csv data so start and end gates were on the same row
+- working w/ Evan to brainstorm next steps for d3 visualization 
