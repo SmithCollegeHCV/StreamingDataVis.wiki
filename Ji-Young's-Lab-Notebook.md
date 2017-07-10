@@ -1,3 +1,6 @@
+## 07/08
+- [x] Worked with Maddy's code so that using the original big sensor data, we can find the distinct paths, see how many cars traveled using that path, and their specific IDs. 
+
 ## 07/05
 - [x] Discussed as a group about what kind of animation or visualization we would want using the car data
 - [x] Made a decision to use a directed graph
