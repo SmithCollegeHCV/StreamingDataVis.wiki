@@ -1,3 +1,8 @@
+## 07/10
+- [x] Put the number of cars using that specific path before the columns of paths (since the length of each distinct path is different)
+- [x] Created a program with Yue that would put each of the paths into a single column (strings)
+- [x] Combine it with the original `sensorData.csv` that contained information on `Timestamp`, `car.id`, `car.type`, and `gate.name`. 
+
 ## 07/08
 - [x] Worked with Maddy's code so that using the original big sensor data, we can find the distinct paths, see how many cars traveled using that path, and their specific IDs. 
 
