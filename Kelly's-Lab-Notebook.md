@@ -1,3 +1,8 @@
+## Mon 7/24
+### By end
+- Cloned RAW graphs from HCV Lab fork and ran it locally
+- Looked into where SVG code was saved and output into box
+
 ## Fri 6/30
 ### End
 - Committed prototype map animation files to master branch
