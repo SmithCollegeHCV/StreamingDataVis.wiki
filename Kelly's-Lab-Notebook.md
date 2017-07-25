@@ -1,4 +1,11 @@
 ## Mon 7/24
+### Goal
+- Output RAW graph d3 code in box
+
+### By end
+- 
+
+## Mon 7/24
 ### By end
 - Cloned RAW graphs from HCV Lab fork and ran it locally
 - Looked into where SVG code was saved and output into box
