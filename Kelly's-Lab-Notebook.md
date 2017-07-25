@@ -1,9 +1,20 @@
-## Mon 7/24
+## Wed 7/26
+### Goal
+- Figure out where table-making code is
+- Highlight table row on mouseover
+
+### By end
+-
+
+## Tue 7/25
 ### Goal
 - Output RAW graph d3 code in box
 
 ### By end
-- 
+- Stopped attempting to output RAW graph d3 code in box because Evan said it wouldn't be useful outside RAW graphs since the d3 code is built around the API
+- Learned some git commands from Evan
+- Decided to try to make table rows and corresponding graph object highlighted upon mouseover
+- Figured out where graph objects are and how data is passed in
 
 ## Mon 7/24
 ### By end
