@@ -1,10 +1,20 @@
+## Thu 7/27
+### Goal
+- Get value of active line back to wherever it was called so we can use it to access objects in the d3 graph
+- Figure out what's going on with the URTC submission (for mental health project text-mining)
+
+### By end
+- 
+
 ## Wed 7/26
 ### Goal
 - Figure out where table-making code is
 - Highlight table row on mouseover
 
 ### By end
--
+- Found and figured out how to use styleActiveLine, a method built into CodeMirror (what user copies and pastes text into)
+- With Evan, put styleActiveLine into RAW graphs code
+- Logged text of active line to console
 
 ## Tue 7/25
 ### Goal
