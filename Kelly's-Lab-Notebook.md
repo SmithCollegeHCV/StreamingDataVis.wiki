@@ -4,7 +4,7 @@
 - Figure out what's going on with the URTC submission (for mental health project text-mining)
 
 ### By end
-- 
+- Made svg color change based on table row selected
 
 ## Wed 7/26
 ### Goal
