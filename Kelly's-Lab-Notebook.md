@@ -4,6 +4,7 @@
 
 ### By end
 - Table rows that are initially white now highlight on mouseover. Initially light green rows do not change colors because of the striped table settings. Have not yet fixed this issue.
+- Stashed code on Github branch "tableHighlight"
 
 ## Thu 7/27
 ### Goal
