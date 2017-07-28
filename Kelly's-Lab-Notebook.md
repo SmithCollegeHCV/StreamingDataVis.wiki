@@ -1,7 +1,13 @@
+## Fri 7/28
+### Goal
+- Make table row highlight on click
+
+### By end
+- 
+
 ## Thu 7/27
 ### Goal
 - Get value of active line back to wherever it was called so we can use it to access objects in the d3 graph
-- Figure out what's going on with the URTC submission (for mental health project text-mining)
 
 ### By end
 - Made svg color change based on table row selected
